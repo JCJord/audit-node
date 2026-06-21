@@ -19,7 +19,7 @@ export interface SidebarItem {
 }
 
 export const navigationItems: SidebarItem[] = [
-  { name: "Dashboard", href: "/", icon: LayoutDashboard },
+  { name: "Dashboard", href: "/dashboard", icon: LayoutDashboard },
   { name: "Inspections", href: "/inspections", icon: ClipboardCheck },
   { name: "Reports", href: "/reports", icon: FileText },
   { name: "Clients", href: "/clients", icon: Users },
