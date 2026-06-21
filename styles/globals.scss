@@ -1,0 +1,91 @@
+// ─── brand ───────────────────────────────────────────
+$primary:       #534AB7;
+$primary-dark:  #3C3489;
+$primary-mid:   #7F77DD;
+$primary-light: #EEEDFE;
+
+// ─── semantic ────────────────────────────────────────
+$success:       #1D9E75;
+$success-light: #EAF3DE;
+$success-text:  #27500A;
+
+$warning:       #BA7517;
+$warning-light: #FAEEDA;
+$warning-text:  #633806;
+
+$danger:        #E24B4A;
+$danger-light:  #FCEBEB;
+$danger-text:   #791F1F;
+
+// ─── neutrals ────────────────────────────────────────
+$bg:            #FFFFFF;
+$bg-secondary:  #F9F9F7;
+$bg-tertiary:   #F1EFE8;
+
+$text:          #1A1A1A;
+$text-muted:    #6B6B68;
+$text-tertiary: #9A9A97;
+
+$border:        rgba(0, 0, 0, 0.10);
+$border-strong: rgba(0, 0, 0, 0.20);
+
+// ─── radius ──────────────────────────────────────────
+$radius-sm: 6px;
+$radius-md: 8px;
+$radius-lg: 12px;
+$radius-xl: 16px;
+
+// ─── CSS variables (runtime, dark mode aware) ────────
+:root {
+  --color-primary:       #{$primary};
+  --color-primary-dark:  #{$primary-dark};
+  --color-primary-mid:   #{$primary-mid};
+  --color-primary-light: #{$primary-light};
+
+  --color-success:       #{$success};
+  --color-success-light: #{$success-light};
+  --color-success-text:  #{$success-text};
+  --color-warning:       #{$warning};
+  --color-warning-light: #{$warning-light};
+  --color-warning-text:  #{$warning-text};
+  --color-danger:        #{$danger};
+  --color-danger-light:  #{$danger-light};
+  --color-danger-text:   #{$danger-text};
+
+  --color-bg:            #{$bg};
+  --color-bg-secondary:  #{$bg-secondary};
+  --color-bg-tertiary:   #{$bg-tertiary};
+  --color-text:          #{$text};
+  --color-text-muted:    #{$text-muted};
+  --color-text-tertiary: #{$text-tertiary};
+  --color-border:        #{$border};
+  --color-border-strong: #{$border-strong};
+
+  --radius-sm: #{$radius-sm};
+  --radius-md: #{$radius-md};
+  --radius-lg: #{$radius-lg};
+  --radius-xl: #{$radius-xl};
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg:            #1A1A1A;
+    --color-bg-secondary:  #232323;
+    --color-bg-tertiary:   #2A2A2A;
+    --color-text:          #F0F0F0;
+    --color-text-muted:    #9A9A97;
+    --color-text-tertiary: #6B6B68;
+    --color-border:        rgba(255, 255, 255, 0.10);
+    --color-border-strong: rgba(255, 255, 255, 0.20);
+  }
+}
+
+
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
